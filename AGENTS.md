@@ -1,4 +1,4 @@
-# Feria Andina · instrucciones para agentes de IA
+# Feria Andina · instrucciones para agentes gde IA
 ## Stack
 - Front: React + TypeScript + Redux Toolkit (carpeta /web)
 - Back: Node + Express + PostgreSQL (carpeta /api)
